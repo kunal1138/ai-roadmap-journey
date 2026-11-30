@@ -69,7 +69,7 @@ Become a AI Professional Generative AI / LLM Engineer in 12-15 months
 | Day 41 | RAG - FAISS Vector DB, SentenceTransformer | ✅ |
 | Day 42 | AI Agents - ReAct, Tool Calling | ✅ |
 | Day 43 | Phase 4 Final - Complete AI Assistant | ✅ |
-| Day 44 | Phase 5: Deployment - Streamlit | 🔜 |
+| Day 44 | Phase 5: Deployment - Streamlit | ✅|
 
 ## Tools & Resources
 - CodeWithHarry (YouTube - Hindi)
@@ -77,3 +77,6 @@ Become a AI Professional Generative AI / LLM Engineer in 12-15 months
 - Hugging Face & LangChain
 - Anthropic Skilljar
 - Google Colab
+
+## Proofs
+- https://ai-roadmap-journey-qu3ev5grzfeqt2c7pg85qk.streamlit.app/
