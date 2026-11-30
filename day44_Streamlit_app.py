@@ -23,3 +23,4 @@ if st.button("Rate this innings"):
         st.warning("Needs work")
 
 st.caption(f"Innings rated so far: {st.session_state.clicks}")
+ 
