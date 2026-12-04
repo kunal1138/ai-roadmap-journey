@@ -80,3 +80,4 @@ Become a AI Professional Generative AI / LLM Engineer in 12-15 months
 
 ## Proofs
 - https://ai-roadmap-journey-qu3ev5grzfeqt2c7pg85qk.streamlit.app/
+- https://ai-roadmap-journey-dkmzzsqm27sqh35kln6lmi.streamlit.app/
