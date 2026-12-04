@@ -27,11 +27,13 @@ st.caption(f"Trained on {n_messages:,} real text messages")
 text = st.text_area("Type or paste a message")
 
 if st.button("Check message"):
-    if text.strip() == "":
+    lines = [line for line in text.splitlines() if line.strip()]
+    if not lines:
         st.warning("Please type a message first")
     else:
-        spam_prob = model.predict_proba([text])[0][1]
-        if spam_prob > 0.5:
-            st.error(f"Spam ({spam_prob * 100:.0f}% sure)")
-        else:
-            st.success(f"Not spam ({(1 - spam_prob) * 100:.0f}% sure)")
+        probs = model.predict_proba(lines)[:, 1]
+        for line, p in zip(lines, probs):
+            if p > 0.5:
+                st.error(f"Spam ({p * 100:.0f}% sure): {line}")
+            else:
+                st.success(f"Not spam ({(1 - p) * 100:.0f}% sure): {line}")
