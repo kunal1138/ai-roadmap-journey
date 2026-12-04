@@ -1,7 +1,7 @@
 # 🤖 AI Career Roadmap Journey
 
 ## Goal
-Become a AI Professional Generative AI / LLM Engineer in 12-15 months
+Become an AI Professional: Generative AI / LLM Engineer in 12-15 months
 
 ## About Me
 - Final Year B.Sc. CS Student
@@ -16,8 +16,8 @@ Become a AI Professional Generative AI / LLM Engineer in 12-15 months
   - ✅ Week 3 - COMPLETED (13-19 days)
 - ✅ Phase 2 (Months 4-6): Machine Learning — COMPLETE!
 - ✅ Phase 3 (Months 7-9): Deep Learning — COMPLETE!
-- 🔜 Phase 4 (Months 10-12): Transformers & GenAI — COMPLETE!
-- ⏳ Phase 5 (Months 13-15): Deployment & Career
+- ✅ Phase 4 (Months 10-12): Transformers & GenAI — COMPLETE!
+- 🔄 Phase 5 (Months 13-15): Deployment & Career — IN PROGRESS (Streamlit done, FastAPI & Docker next)
 
 ## Certifications
 - 🏆 AI Fluency for Students - Anthropic ✅
@@ -69,7 +69,10 @@ Become a AI Professional Generative AI / LLM Engineer in 12-15 months
 | Day 41 | RAG - FAISS Vector DB, SentenceTransformer | ✅ |
 | Day 42 | AI Agents - ReAct, Tool Calling | ✅ |
 | Day 43 | Phase 4 Final - Complete AI Assistant | ✅ |
-| Day 44 | Phase 5: Deployment - Streamlit | ✅|
+| Day 44 | Phase 5: Streamlit Basics - Widgets, session_state, Deployment | ✅ |
+| Day 45 | Streamlit + ML Model - Spam Detector, cache_resource | ✅ |
+| Day 46 | Spam Detector v2 - Real Data (5,572 SMS), Train/Test Split, Recall | ✅ |
+| Day 47 | Streamlit + Groq Chatbot - Chat Memory, System Prompt, Secrets | ✅ |
 
 ## Tools & Resources
 - CodeWithHarry (YouTube - Hindi)
@@ -77,7 +80,11 @@ Become a AI Professional Generative AI / LLM Engineer in 12-15 months
 - Hugging Face & LangChain
 - Anthropic Skilljar
 - Google Colab
+- Streamlit Community Cloud, scikit-learn, Groq API
 
-## Proofs
-- https://ai-roadmap-journey-qu3ev5grzfeqt2c7pg85qk.streamlit.app/
-- https://ai-roadmap-journey-dkmzzsqm27sqh35kln6lmi.streamlit.app/
+## Proofs (Live Apps)
+- Day 44 - Cricket Player Rating Predictor: [paste link]
+- Day 45 / 46 - Spam Message Detector: [paste link]
+- Day 47 - Cricket Buddy Chatbot (Groq): [paste link]
+
+Note: free apps on Streamlit Community Cloud go to sleep after about 12 hours without visitors. Tap "Yes, get this app back up!" and wait a minute or two.
