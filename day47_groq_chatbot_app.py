@@ -9,7 +9,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = [
         {
             "role": "system",
-            "content": "You are a friendly assistant who explains things simply and loves cricket.",
+            "content": "You are a friendly assistant who loves cricket. Keep answers short, under 4 sentences, and explain things simply.",
         }
     ]
 
