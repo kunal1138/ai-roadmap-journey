@@ -73,6 +73,7 @@ Become an AI Professional: Generative AI / LLM Engineer in 12-15 months
 | Day 45 | Streamlit + ML Model - Spam Detector, cache_resource | ✅ |
 | Day 46 | Spam Detector v2 - Real Data (5,572 SMS), Train/Test Split, Recall | ✅ |
 | Day 47 | Streamlit + Groq Chatbot - Chat Memory, System Prompt, Secrets | ✅ |
+| Day 48 | FastAPI - Spam Detector API, GET/POST, Pydantic validation | ✅ |
 
 ## Tools & Resources
 - CodeWithHarry (YouTube - Hindi)
