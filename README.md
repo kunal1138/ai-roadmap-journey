@@ -75,6 +75,7 @@ Become an AI Professional: Generative AI / LLM Engineer in 12-15 months
 | Day 47 | Streamlit + Groq Chatbot - Chat Memory, System Prompt, Secrets | ✅ |
 | Day 48 | FastAPI - Spam Detector API, GET/POST, Pydantic validation | ✅ |
 | Day 49 | Docker - Dockerfile, image vs container, FastAPI spam API in a container (Codespaces) | ✅ |
+| Day 50 | Streamlit frontend + FastAPI backend - two services talking over HTTP | ✅ |
 
 ## Tools & Resources
 - CodeWithHarry (YouTube - Hindi)
