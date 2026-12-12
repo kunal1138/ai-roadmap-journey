@@ -12,9 +12,9 @@ Become an AI Professional: Generative AI / LLM Engineer in 12-15 months
 ## 🚀 Featured Projects
 | Project | Live demo | Code |
 |---|---|---|
-| Spam Message Detector (real SMS data) | [Open app](PASTE-LINK) | day46_spam_detector_real_data_app.py |
-| Cricket Buddy Chatbot (Groq LLM, chat memory) | [Open app](PASTE-LINK) | day47_groq_chatbot_app.py |
-| Cricket Player Rating Predictor | [Open app](PASTE-LINK) | day44-Streamlit_app.py |
+| Spam Message Detector (real SMS data) | [Open app](https://ai-roadmap-journey-dkmzzsqm27sqh35kln6lmi.streamlit.app/) | day46_spam_detector_real_data_app.py |
+| Cricket Buddy Chatbot (Groq LLM, chat memory) | [Open app](https://ai-roadmap-journey-qu3ev5grzfeqt2c7pg85qk.streamlit.app/) | day47_groq_chatbot_app.py |
+| Cricket Player Rating Predictor | [Open app](https://ai-roadmap-journey-4nxbjrcyoztvgpeiiq64pf.streamlit.app/)| day44-Streamlit_app.py |
 | Spam Detector API (FastAPI + Docker) | Runs locally | day49_docker/ |
 | Streamlit frontend + FastAPI backend | Runs locally | day50_streamlit_api/ |
 
