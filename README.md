@@ -85,6 +85,7 @@ Become an AI Professional: Generative AI / LLM Engineer in 12-15 months
 | Day 48 | FastAPI - Spam Detector API, GET/POST, Pydantic validation | ✅ |
 | Day 49 | Docker - Dockerfile, image vs container, FastAPI spam API in a container (Codespaces) | ✅ |
 | Day 50 | Streamlit frontend + FastAPI backend - two services talking over HTTP | ✅ |
+| Day 51 | Portfolio cleanup - profile README, featured projects, repo description | ✅ |
 
 ## Tools & Resources
 - CodeWithHarry (YouTube - Hindi)
