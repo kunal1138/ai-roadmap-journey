@@ -9,6 +9,15 @@ Become an AI Professional: Generative AI / LLM Engineer in 12-15 months
 - Started: August 2026
 - GitHub: github.com/kunal1138
 
+## 🚀 Featured Projects
+| Project | Live demo | Code |
+|---|---|---|
+| Spam Message Detector (real SMS data) | [Open app](PASTE-LINK) | day46_spam_detector_real_data_app.py |
+| Cricket Buddy Chatbot (Groq LLM, chat memory) | [Open app](PASTE-LINK) | day47_groq_chatbot_app.py |
+| Cricket Player Rating Predictor | [Open app](PASTE-LINK) | day44-Streamlit_app.py |
+| Spam Detector API (FastAPI + Docker) | Runs locally | day49_docker/ |
+| Streamlit frontend + FastAPI backend | Runs locally | day50_streamlit_api/ |
+
 ## Roadmap Phases
 - ✅ Phase 1 (Months 1-3): Python + Foundations
   - ✅ Week 1 - COMPLETED (7/7 days)
